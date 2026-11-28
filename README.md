@@ -27,12 +27,11 @@ The goal is to show how people discuss a topic by revealing clusters of related 
 │   ├── PS_1_Data_Mining.ipynb    # Influencer and KOL analysis
 │   └── PS_2_Data_Mining.ipynb    # Hashtag community detection
 ├── Visualisations/
-│   └── sample.txt                # Placeholder for charts and images
 ├── README.md
 └── requirements.txt
 ```
 
-The Visualisations folder is reserved for charts, graphs, screenshots, and other output that may be added later.
+The Visualisations folder is reserved for charts, graphs, screenshots, and other output.
 
 ## Getting started
 
