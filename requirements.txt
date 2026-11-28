@@ -1,0 +1,19 @@
+numpy
+pandas
+matplotlib
+networkx
+tqdm
+scikit-learn
+torch
+torch-geometric
+sentence-transformers
+gensim
+igraph
+leidenalg
+neo4j
+python-dotenv
+
+# Optional GPU-only packages for the cuML and cuPy sections:
+# cupy
+# cudf-cu12
+# cuml-cu12
